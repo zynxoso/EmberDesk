@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest a diagnostic check or an improvement to a support workflow.
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: What support problem are you trying to solve?
+      description: Describe the symptom and your current steps without client or device identifiers.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should EmberDesk show or do?
+      description: Include useful Windows evidence, possible false positives and how you would verify the result.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Permissions and impact
+      description: Mention network requests, elevation, device changes or disruption if applicable.
+

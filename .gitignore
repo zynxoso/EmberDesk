@@ -1,0 +1,44 @@
+# Cargo and local tool installations
+/target/
+/.build/
+/dist/
+node_modules/
+__pycache__/
+*.pyc
+
+# Machine-specific development state
+/.vs/
+/.vscode/
+/.idea/
+/.codex/
+/.agents/
+/AGENTS.md
+.env
+.env.*
+*.user
+*.suo
+*.local.*
+*.log
+*.tmp
+*.bak
+*.dmp
+*.pdb
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Packages, signing material and local diagnostics
+*.exe
+*.exe.WebView2/
+*.msi
+*.zip
+*.7z
+*.pfx
+*.p12
+*.pem
+*.key
+/installer/Output/
+/SHA256SUMS.txt
+EmberDesk-report.*
+Battery-*.html
+
